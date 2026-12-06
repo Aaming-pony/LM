@@ -1,0 +1,2928 @@
+[
+  {
+    "file": "cel-000.png",
+    "time": 0.0,
+    "center": 283.0,
+    "figure_height": 1152,
+    "display_scale": 1.4322916666666667,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      741,
+      448,
+      1305,
+      1600
+    ]
+  },
+  {
+    "file": "cel-001.png",
+    "time": 0.16,
+    "center": 363.0,
+    "figure_height": 1156,
+    "display_scale": 1.4187630537111506,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      661,
+      444,
+      1369,
+      1600
+    ]
+  },
+  {
+    "file": "cel-002.png",
+    "time": 0.3,
+    "center": 503.0,
+    "figure_height": 1144,
+    "display_scale": 1.4293139293139294,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      521,
+      456,
+      1393,
+      1600
+    ]
+  },
+  {
+    "file": "cel-003.png",
+    "time": 0.43,
+    "center": 322.0,
+    "figure_height": 1148,
+    "display_scale": 1.4286499042596603,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      702,
+      452,
+      1402,
+      1600
+    ]
+  },
+  {
+    "file": "cel-004.png",
+    "time": 0.55,
+    "center": 345.0,
+    "figure_height": 1144,
+    "display_scale": 1.424982674982675,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      679,
+      456,
+      1343,
+      1600
+    ]
+  },
+  {
+    "file": "cel-005.png",
+    "time": 0.65,
+    "center": 307.0,
+    "figure_height": 1140,
+    "display_scale": 1.4343290659080135,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      717,
+      460,
+      1449,
+      1600
+    ]
+  },
+  {
+    "file": "cel-006.png",
+    "time": 0.74,
+    "center": 328.0,
+    "figure_height": 1164,
+    "display_scale": 1.4175257731958764,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      696,
+      436,
+      1500,
+      1600
+    ]
+  },
+  {
+    "file": "cel-007.png",
+    "time": 0.8,
+    "center": 432.0,
+    "figure_height": 1164,
+    "display_scale": 1.4175257731958764,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      592,
+      436,
+      1468,
+      1600
+    ]
+  },
+  {
+    "file": "cel-008.png",
+    "time": 0.88,
+    "center": 465.0,
+    "figure_height": 1160,
+    "display_scale": 1.4224137931034482,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      559,
+      440,
+      1455,
+      1600
+    ]
+  },
+  {
+    "file": "cel-009.png",
+    "time": 0.96,
+    "center": 419.0,
+    "figure_height": 1422,
+    "display_scale": 1.1533685584318496,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "native_single_cel",
+    "ground_y": 1600,
+    "art_box": [
+      605,
+      112,
+      1379,
+      1600
+    ]
+  },
+  {
+    "file": "cel-010.png",
+    "time": 1.06,
+    "center": 350.0,
+    "figure_height": 1160,
+    "display_scale": 1.4266853059956508,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      674,
+      440,
+      1298,
+      1600
+    ]
+  },
+  {
+    "file": "cel-011.png",
+    "time": 1.17,
+    "center": 517.0,
+    "figure_height": 1160,
+    "display_scale": 1.4266853059956508,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      507,
+      440,
+      1291,
+      1600
+    ]
+  },
+  {
+    "file": "cel-012.png",
+    "time": 1.3,
+    "center": 566.0,
+    "figure_height": 1180,
+    "display_scale": 1.4780882577492747,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      458,
+      420,
+      1402,
+      1600
+    ]
+  },
+  {
+    "file": "cel-013.png",
+    "time": 1.43,
+    "center": 591.0,
+    "figure_height": 1188,
+    "display_scale": 1.4097430764097432,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      433,
+      412,
+      1437,
+      1600
+    ]
+  },
+  {
+    "file": "cel-014.png",
+    "time": 1.58,
+    "center": 395.0,
+    "figure_height": 1184,
+    "display_scale": 1.4145057219381545,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      629,
+      416,
+      1373,
+      1600
+    ]
+  },
+  {
+    "file": "cel-015.png",
+    "time": 1.72,
+    "center": 259.0,
+    "figure_height": 1196,
+    "display_scale": 1.4085992346861913,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      765,
+      404,
+      1321,
+      1600
+    ]
+  },
+  {
+    "file": "cel-016.png",
+    "time": 1.89,
+    "center": 337.0,
+    "figure_height": 1192,
+    "display_scale": 1.413326077755608,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      687,
+      408,
+      1235,
+      1600
+    ]
+  },
+  {
+    "file": "cel-017.png",
+    "time": 2.0,
+    "center": 242.0,
+    "figure_height": 1196,
+    "display_scale": 1.412742173611739,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      782,
+      404,
+      1242,
+      1600
+    ]
+  },
+  {
+    "file": "cel-018.png",
+    "time": 2.13,
+    "center": 280.0,
+    "figure_height": 1259,
+    "display_scale": 1.4010833709006862,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      744,
+      336,
+      1276,
+      1600
+    ]
+  },
+  {
+    "file": "cel-019.png",
+    "time": 2.38,
+    "center": 304.0,
+    "figure_height": 1235,
+    "display_scale": 1.3801655906919064,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      720,
+      344,
+      1280,
+      1600
+    ]
+  },
+  {
+    "file": "cel-020.png",
+    "time": 2.56,
+    "center": 309.0,
+    "figure_height": 1212,
+    "display_scale": 1.4145333452264146,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      715,
+      388,
+      1315,
+      1600
+    ]
+  },
+  {
+    "file": "cel-021.png",
+    "time": 2.73,
+    "center": 353.0,
+    "figure_height": 1151,
+    "display_scale": 1.4034016640445832,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      671,
+      448,
+      1307,
+      1600
+    ]
+  },
+  {
+    "file": "cel-022.png",
+    "time": 2.94,
+    "center": 355.0,
+    "figure_height": 1152,
+    "display_scale": 1.4021834334334333,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      669,
+      448,
+      1277,
+      1600
+    ]
+  },
+  {
+    "file": "cel-023.png",
+    "time": 3.18,
+    "center": 559.0,
+    "figure_height": 1148,
+    "display_scale": 1.4070690899959193,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      465,
+      452,
+      1569,
+      1600
+    ]
+  },
+  {
+    "file": "cel-024.png",
+    "time": 3.32,
+    "center": 488.0,
+    "figure_height": 1156,
+    "display_scale": 1.433623462341661,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      536,
+      444,
+      1584,
+      1600
+    ]
+  },
+  {
+    "file": "cel-025.png",
+    "time": 3.49,
+    "center": 410.0,
+    "figure_height": 1160,
+    "display_scale": 1.4224137931034482,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      614,
+      440,
+      1398,
+      1600
+    ]
+  },
+  {
+    "file": "cel-026.png",
+    "time": 3.64,
+    "center": 262.0,
+    "figure_height": 1160,
+    "display_scale": 1.4224137931034482,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      762,
+      440,
+      1310,
+      1600
+    ]
+  },
+  {
+    "file": "cel-027.png",
+    "time": 3.78,
+    "center": 317.0,
+    "figure_height": 1152,
+    "display_scale": 1.4259820117474302,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      707,
+      448,
+      1327,
+      1600
+    ]
+  },
+  {
+    "file": "cel-028.png",
+    "time": 3.93,
+    "center": 340.0,
+    "figure_height": 1156,
+    "display_scale": 1.4273356401384083,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      684,
+      444,
+      1324,
+      1600
+    ]
+  },
+  {
+    "file": "cel-029.png",
+    "time": 4.08,
+    "center": 375.0,
+    "figure_height": 1168,
+    "display_scale": 1.425117675457124,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      649,
+      432,
+      1445,
+      1600
+    ]
+  },
+  {
+    "file": "cel-030.png",
+    "time": 4.22,
+    "center": 403.0,
+    "figure_height": 1176,
+    "display_scale": 1.4216038838442866,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      621,
+      424,
+      1477,
+      1600
+    ]
+  },
+  {
+    "file": "cel-031.png",
+    "time": 4.37,
+    "center": 337.0,
+    "figure_height": 1169,
+    "display_scale": 1.423898584203525,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      687,
+      428,
+      1355,
+      1600
+    ]
+  },
+  {
+    "file": "cel-032.png",
+    "time": 4.51,
+    "center": 358.0,
+    "figure_height": 1161,
+    "display_scale": 1.4149278876253573,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      666,
+      436,
+      1294,
+      1600
+    ]
+  },
+  {
+    "file": "cel-033.png",
+    "time": 4.67,
+    "center": 363.0,
+    "figure_height": 1154,
+    "display_scale": 1.4172119194680064,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      661,
+      444,
+      1325,
+      1600
+    ]
+  },
+  {
+    "file": "cel-034.png",
+    "time": 4.82,
+    "center": 357.0,
+    "figure_height": 1164,
+    "display_scale": 1.4175257731958764,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      667,
+      436,
+      1267,
+      1600
+    ]
+  },
+  {
+    "file": "cel-035.png",
+    "time": 4.97,
+    "center": 320.0,
+    "figure_height": 1160,
+    "display_scale": 1.4224137931034482,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      704,
+      440,
+      1348,
+      1600
+    ]
+  },
+  {
+    "file": "cel-036.png",
+    "time": 5.12,
+    "center": 302.0,
+    "figure_height": 1168,
+    "display_scale": 1.4313408967473298,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      722,
+      432,
+      1306,
+      1600
+    ]
+  },
+  {
+    "file": "cel-037.png",
+    "time": 5.26,
+    "center": 285.0,
+    "figure_height": 1164,
+    "display_scale": 1.430014987056633,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      739,
+      436,
+      1323,
+      1600
+    ]
+  },
+  {
+    "file": "cel-038.png",
+    "time": 5.42,
+    "center": 295.0,
+    "figure_height": 1168,
+    "display_scale": 1.4188944541669182,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      729,
+      432,
+      1257,
+      1600
+    ]
+  },
+  {
+    "file": "cel-039.png",
+    "time": 5.58,
+    "center": 298.0,
+    "figure_height": 1152,
+    "display_scale": 1.4259820117474302,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      726,
+      448,
+      1258,
+      1600
+    ]
+  },
+  {
+    "file": "cel-040.png",
+    "time": 5.73,
+    "center": 308.0,
+    "figure_height": 1148,
+    "display_scale": 1.4246189504059925,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      716,
+      452,
+      1352,
+      1600
+    ]
+  },
+  {
+    "file": "cel-041.png",
+    "time": 5.88,
+    "center": 276.0,
+    "figure_height": 1176,
+    "display_scale": 1.403061224489796,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      748,
+      400,
+      1320,
+      1600
+    ]
+  },
+  {
+    "file": "cel-042.png",
+    "time": 6.02,
+    "center": 326.0,
+    "figure_height": 1173,
+    "display_scale": 1.4004529220230517,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      698,
+      404,
+      1302,
+      1600
+    ]
+  },
+  {
+    "file": "cel-043.png",
+    "time": 6.16,
+    "center": 345.0,
+    "figure_height": 1148,
+    "display_scale": 1.4246189504059925,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      679,
+      448,
+      1299,
+      1600
+    ]
+  },
+  {
+    "file": "cel-044.png",
+    "time": 6.28,
+    "center": 307.0,
+    "figure_height": 1220,
+    "display_scale": 1.4179966779807902,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      717,
+      376,
+      1325,
+      1600
+    ]
+  },
+  {
+    "file": "cel-045.png",
+    "time": 6.4,
+    "center": 246.0,
+    "figure_height": 1204,
+    "display_scale": 1.4126919080305005,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      778,
+      396,
+      1322,
+      1600
+    ]
+  },
+  {
+    "file": "cel-046.png",
+    "time": 6.51,
+    "center": 283.0,
+    "figure_height": 1140,
+    "display_scale": 1.421864131694876,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      741,
+      460,
+      1325,
+      1600
+    ]
+  },
+  {
+    "file": "cel-047.png",
+    "time": 6.61,
+    "center": 277.0,
+    "figure_height": 1156,
+    "display_scale": 1.4210478179351556,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      747,
+      444,
+      1355,
+      1600
+    ]
+  },
+  {
+    "file": "cel-048.png",
+    "time": 6.74,
+    "center": 234.0,
+    "figure_height": 1160,
+    "display_scale": 1.4163351016799293,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      790,
+      440,
+      1294,
+      1600
+    ]
+  },
+  {
+    "file": "cel-049.png",
+    "time": 6.86,
+    "center": 257.0,
+    "figure_height": 1160,
+    "display_scale": 1.4224137931034482,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      767,
+      440,
+      1211,
+      1600
+    ]
+  },
+  {
+    "file": "cel-050.png",
+    "time": 6.99,
+    "center": 231.0,
+    "figure_height": 1160,
+    "display_scale": 1.4224137931034482,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      793,
+      440,
+      1217,
+      1600
+    ]
+  },
+  {
+    "file": "cel-051.png",
+    "time": 7.13,
+    "center": 250.0,
+    "figure_height": 1160,
+    "display_scale": 1.4284924845269673,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      774,
+      440,
+      1210,
+      1600
+    ]
+  },
+  {
+    "file": "cel-052.png",
+    "time": 7.26,
+    "center": 280.0,
+    "figure_height": 1160,
+    "display_scale": 1.4224137931034482,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      744,
+      440,
+      1224,
+      1600
+    ]
+  },
+  {
+    "file": "cel-053.png",
+    "time": 7.41,
+    "center": 316.0,
+    "figure_height": 1160,
+    "display_scale": 1.4224137931034482,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      708,
+      440,
+      1304,
+      1600
+    ]
+  },
+  {
+    "file": "cel-054.png",
+    "time": 7.55,
+    "center": 295.0,
+    "figure_height": 1156,
+    "display_scale": 1.4212359151805518,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      729,
+      444,
+      1277,
+      1600
+    ]
+  },
+  {
+    "file": "cel-055.png",
+    "time": 7.68,
+    "center": 268.0,
+    "figure_height": 1152,
+    "display_scale": 1.4261707621082622,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      756,
+      448,
+      1236,
+      1600
+    ]
+  },
+  {
+    "file": "cel-056.png",
+    "time": 7.84,
+    "center": 244.0,
+    "figure_height": 1157,
+    "display_scale": 1.4139130820202557,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      780,
+      440,
+      1244,
+      1600
+    ]
+  },
+  {
+    "file": "cel-057.png",
+    "time": 7.99,
+    "center": 267.0,
+    "figure_height": 1160,
+    "display_scale": 1.4102564102564101,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      757,
+      440,
+      1245,
+      1600
+    ]
+  },
+  {
+    "file": "cel-058.png",
+    "time": 8.14,
+    "center": 223.0,
+    "figure_height": 1156,
+    "display_scale": 1.4151361902226953,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      801,
+      444,
+      1265,
+      1600
+    ]
+  },
+  {
+    "file": "cel-059.png",
+    "time": 8.27,
+    "center": 226.0,
+    "figure_height": 1152,
+    "display_scale": 1.413928952991453,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      798,
+      448,
+      1270,
+      1600
+    ]
+  },
+  {
+    "file": "cel-060.png",
+    "time": 8.41,
+    "center": 250.0,
+    "figure_height": 1160,
+    "display_scale": 1.4163351016799293,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      774,
+      440,
+      1234,
+      1600
+    ]
+  },
+  {
+    "file": "cel-061.png",
+    "time": 8.56,
+    "center": 278.0,
+    "figure_height": 1164,
+    "display_scale": 1.4175257731958764,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      746,
+      436,
+      1258,
+      1600
+    ]
+  },
+  {
+    "file": "cel-062.png",
+    "time": 8.71,
+    "center": 271.0,
+    "figure_height": 1164,
+    "display_scale": 1.4235835756454314,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      753,
+      436,
+      1241,
+      1600
+    ]
+  },
+  {
+    "file": "cel-063.png",
+    "time": 8.85,
+    "center": 253.0,
+    "figure_height": 1168,
+    "display_scale": 1.4187082894274674,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      771,
+      432,
+      1259,
+      1600
+    ]
+  },
+  {
+    "file": "cel-064.png",
+    "time": 9.0,
+    "center": 248.0,
+    "figure_height": 1164,
+    "display_scale": 1.4175257731958764,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      776,
+      436,
+      1236,
+      1600
+    ]
+  },
+  {
+    "file": "cel-065.png",
+    "time": 9.13,
+    "center": 262.0,
+    "figure_height": 1160,
+    "display_scale": 1.4224137931034482,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      762,
+      440,
+      1250,
+      1600
+    ]
+  },
+  {
+    "file": "cel-066.png",
+    "time": 9.29,
+    "center": 291.0,
+    "figure_height": 1172,
+    "display_scale": 1.425899186138094,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      733,
+      428,
+      1225,
+      1600
+    ]
+  },
+  {
+    "file": "cel-067.png",
+    "time": 9.43,
+    "center": 302.0,
+    "figure_height": 1156,
+    "display_scale": 1.4334353650962648,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      722,
+      444,
+      1242,
+      1600
+    ]
+  },
+  {
+    "file": "cel-068.png",
+    "time": 9.58,
+    "center": 276.0,
+    "figure_height": 1156,
+    "display_scale": 1.4334353650962648,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      748,
+      444,
+      1192,
+      1600
+    ]
+  },
+  {
+    "file": "cel-069.png",
+    "time": 9.72,
+    "center": 237.0,
+    "figure_height": 1156,
+    "display_scale": 1.4212359151805518,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      787,
+      444,
+      1251,
+      1600
+    ]
+  },
+  {
+    "file": "cel-070.png",
+    "time": 9.86,
+    "center": 247.0,
+    "figure_height": 1152,
+    "display_scale": 1.4322916666666667,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      777,
+      448,
+      1237,
+      1600
+    ]
+  },
+  {
+    "file": "cel-071.png",
+    "time": 10.01,
+    "center": 348.0,
+    "figure_height": 1164,
+    "display_scale": 1.4235835756454314,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      676,
+      436,
+      1296,
+      1600
+    ]
+  },
+  {
+    "file": "cel-072.png",
+    "time": 10.14,
+    "center": 301.0,
+    "figure_height": 1140,
+    "display_scale": 1.4278093883357041,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      723,
+      460,
+      1183,
+      1600
+    ]
+  },
+  {
+    "file": "cel-073.png",
+    "time": 10.25,
+    "center": 274.0,
+    "figure_height": 1144,
+    "display_scale": 1.4293139293139294,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      750,
+      456,
+      1222,
+      1600
+    ]
+  },
+  {
+    "file": "cel-074.png",
+    "time": 10.36,
+    "center": 253.0,
+    "figure_height": 1140,
+    "display_scale": 1.4278093883357041,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      771,
+      460,
+      1307,
+      1600
+    ]
+  },
+  {
+    "file": "cel-075.png",
+    "time": 10.5,
+    "center": 239.0,
+    "figure_height": 1136,
+    "display_scale": 1.4262942519984774,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      785,
+      464,
+      1321,
+      1600
+    ]
+  },
+  {
+    "file": "cel-076.png",
+    "time": 10.65,
+    "center": 239.0,
+    "figure_height": 1121,
+    "display_scale": 1.4188586445499916,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      785,
+      320,
+      1365,
+      1600
+    ]
+  },
+  {
+    "file": "cel-077.png",
+    "time": 10.81,
+    "center": 281.0,
+    "figure_height": 1271,
+    "display_scale": 1.3157335147893763,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      743,
+      300,
+      1247,
+      1600
+    ]
+  },
+  {
+    "file": "cel-078.png",
+    "time": 10.99,
+    "center": 340.0,
+    "figure_height": 1240,
+    "display_scale": 1.4325414123801221,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      684,
+      360,
+      1248,
+      1600
+    ]
+  },
+  {
+    "file": "cel-079.png",
+    "time": 11.15,
+    "center": 282.0,
+    "figure_height": 1160,
+    "display_scale": 1.4352283317800558,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      742,
+      440,
+      1318,
+      1600
+    ]
+  },
+  {
+    "file": "cel-080.png",
+    "time": 11.29,
+    "center": 288.0,
+    "figure_height": 1160,
+    "display_scale": 1.4224137931034482,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      736,
+      440,
+      1360,
+      1600
+    ]
+  },
+  {
+    "file": "cel-081.png",
+    "time": 11.44,
+    "center": 449.0,
+    "figure_height": 1152,
+    "display_scale": 1.4258399024024024,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      575,
+      448,
+      1467,
+      1600
+    ]
+  },
+  {
+    "file": "cel-082.png",
+    "time": 11.59,
+    "center": 447.0,
+    "figure_height": 1152,
+    "display_scale": 1.4322916666666667,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      577,
+      448,
+      1513,
+      1600
+    ]
+  },
+  {
+    "file": "cel-083.png",
+    "time": 11.74,
+    "center": 353.0,
+    "figure_height": 1362,
+    "display_scale": 1.2114537444933922,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "native_single_cel",
+    "ground_y": 1600,
+    "art_box": [
+      671,
+      238,
+      1358,
+      1600
+    ]
+  },
+  {
+    "file": "cel-084.png",
+    "time": 11.89,
+    "center": 257.0,
+    "figure_height": 1216,
+    "display_scale": 1.3752444879089616,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      767,
+      384,
+      1351,
+      1600
+    ]
+  },
+  {
+    "file": "cel-085.png",
+    "time": 12.04,
+    "center": 502.0,
+    "figure_height": 1216,
+    "display_scale": 1.363020092460882,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      522,
+      384,
+      1490,
+      1600
+    ]
+  },
+  {
+    "file": "cel-086.png",
+    "time": 12.18,
+    "center": 380.0,
+    "figure_height": 1208,
+    "display_scale": 1.3781993914444244,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      644,
+      392,
+      1384,
+      1600
+    ]
+  },
+  {
+    "file": "cel-087.png",
+    "time": 12.31,
+    "center": 513.0,
+    "figure_height": 1204,
+    "display_scale": 1.3704318936877076,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      511,
+      392,
+      1475,
+      1600
+    ]
+  },
+  {
+    "file": "cel-088.png",
+    "time": 12.47,
+    "center": 460.0,
+    "figure_height": 1220,
+    "display_scale": 1.3707354895879487,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      564,
+      380,
+      1436,
+      1600
+    ]
+  },
+  {
+    "file": "cel-089.png",
+    "time": 12.61,
+    "center": 412.0,
+    "figure_height": 1208,
+    "display_scale": 1.3781993914444244,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      612,
+      392,
+      1380,
+      1600
+    ]
+  },
+  {
+    "file": "cel-090.png",
+    "time": 12.76,
+    "center": 331.0,
+    "figure_height": 1196,
+    "display_scale": 1.379598662207358,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      693,
+      404,
+      1317,
+      1600
+    ]
+  },
+  {
+    "file": "cel-091.png",
+    "time": 12.91,
+    "center": 517.0,
+    "figure_height": 1192,
+    "display_scale": 1.3779929258117176,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      507,
+      408,
+      1463,
+      1600
+    ]
+  },
+  {
+    "file": "cel-092.png",
+    "time": 13.04,
+    "center": 529.0,
+    "figure_height": 1196,
+    "display_scale": 1.379598662207358,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      495,
+      404,
+      1491,
+      1600
+    ]
+  },
+  {
+    "file": "cel-093.png",
+    "time": 13.19,
+    "center": 318.0,
+    "figure_height": 1188,
+    "display_scale": 1.3826326326326326,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      706,
+      412,
+      1286,
+      1600
+    ]
+  },
+  {
+    "file": "cel-094.png",
+    "time": 13.32,
+    "center": 400.0,
+    "figure_height": 1238,
+    "display_scale": 1.302776928786622,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "native_single_cel",
+    "ground_y": 1600,
+    "art_box": [
+      624,
+      362,
+      1370,
+      1600
+    ]
+  },
+  {
+    "file": "cel-095.png",
+    "time": 13.42,
+    "center": 522.0,
+    "figure_height": 1184,
+    "display_scale": 1.368471512052593,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      502,
+      416,
+      1426,
+      1600
+    ]
+  },
+  {
+    "file": "cel-096.png",
+    "time": 13.53,
+    "center": 428.0,
+    "figure_height": 1120,
+    "display_scale": 1.425249169435216,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      596,
+      480,
+      1476,
+      1600
+    ]
+  },
+  {
+    "file": "cel-097.png",
+    "time": 13.67,
+    "center": 349.0,
+    "figure_height": 1140,
+    "display_scale": 1.427172582619339,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      675,
+      460,
+      1371,
+      1600
+    ]
+  },
+  {
+    "file": "cel-098.png",
+    "time": 13.81,
+    "center": 299.0,
+    "figure_height": 1180,
+    "display_scale": 1.4113125739061885,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      725,
+      420,
+      1317,
+      1600
+    ]
+  },
+  {
+    "file": "cel-099.png",
+    "time": 13.95,
+    "center": 271.0,
+    "figure_height": 1174,
+    "display_scale": 1.4250623984786657,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      753,
+      424,
+      1257,
+      1600
+    ]
+  },
+  {
+    "file": "cel-100.png",
+    "time": 14.09,
+    "center": 320.0,
+    "figure_height": 1196,
+    "display_scale": 1.4180990899898889,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      704,
+      404,
+      1200,
+      1600
+    ]
+  },
+  {
+    "file": "cel-101.png",
+    "time": 14.23,
+    "center": 235.0,
+    "figure_height": 1255,
+    "display_scale": 1.4737329750764385,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      789,
+      280,
+      1249,
+      1600
+    ]
+  },
+  {
+    "file": "cel-102.png",
+    "time": 14.37,
+    "center": 269.0,
+    "figure_height": 1267,
+    "display_scale": 1.4294891797140288,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      755,
+      276,
+      1247,
+      1600
+    ]
+  },
+  {
+    "file": "cel-103.png",
+    "time": 14.51,
+    "center": 294.0,
+    "figure_height": 1200,
+    "display_scale": 1.4325581395348836,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      730,
+      400,
+      1238,
+      1600
+    ]
+  },
+  {
+    "file": "cel-104.png",
+    "time": 14.66,
+    "center": 314.0,
+    "figure_height": 1200,
+    "display_scale": 1.4261627906976746,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      710,
+      400,
+      1250,
+      1600
+    ]
+  },
+  {
+    "file": "cel-105.png",
+    "time": 14.8,
+    "center": 241.0,
+    "figure_height": 1188,
+    "display_scale": 1.4276485788113695,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      783,
+      412,
+      1271,
+      1600
+    ]
+  },
+  {
+    "file": "cel-106.png",
+    "time": 14.94,
+    "center": 248.0,
+    "figure_height": 1180,
+    "display_scale": 1.4178163184864012,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      776,
+      420,
+      1296,
+      1600
+    ]
+  },
+  {
+    "file": "cel-107.png",
+    "time": 15.08,
+    "center": 249.0,
+    "figure_height": 1180,
+    "display_scale": 1.4243200630666142,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      775,
+      420,
+      1339,
+      1600
+    ]
+  },
+  {
+    "file": "cel-108.png",
+    "time": 15.22,
+    "center": 336.0,
+    "figure_height": 1164,
+    "display_scale": 1.42411891632702,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      688,
+      436,
+      1404,
+      1600
+    ]
+  },
+  {
+    "file": "cel-109.png",
+    "time": 15.36,
+    "center": 353.0,
+    "figure_height": 1152,
+    "display_scale": 1.4256298449612403,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      671,
+      448,
+      1507,
+      1600
+    ]
+  },
+  {
+    "file": "cel-110.png",
+    "time": 15.5,
+    "center": 398.0,
+    "figure_height": 1128,
+    "display_scale": 1.4287481444829293,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      626,
+      428,
+      1454,
+      1600
+    ]
+  },
+  {
+    "file": "cel-111.png",
+    "time": 15.64,
+    "center": 394.0,
+    "figure_height": 1124,
+    "display_scale": 1.4270048828933213,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      630,
+      380,
+      1510,
+      1600
+    ]
+  },
+  {
+    "file": "cel-112.png",
+    "time": 15.78,
+    "center": 401.0,
+    "figure_height": 1129,
+    "display_scale": 1.4274826456835645,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      623,
+      348,
+      1519,
+      1600
+    ]
+  },
+  {
+    "file": "cel-113.png",
+    "time": 15.92,
+    "center": 402.0,
+    "figure_height": 1132,
+    "display_scale": 1.4236995644670887,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      622,
+      344,
+      1482,
+      1600
+    ]
+  },
+  {
+    "file": "cel-114.png",
+    "time": 16.06,
+    "center": 386.0,
+    "figure_height": 1120,
+    "display_scale": 1.4321013289036546,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      638,
+      384,
+      1470,
+      1600
+    ]
+  },
+  {
+    "file": "cel-115.png",
+    "time": 16.2,
+    "center": 384.0,
+    "figure_height": 1137,
+    "display_scale": 1.4241885009510955,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      640,
+      340,
+      1412,
+      1600
+    ]
+  },
+  {
+    "file": "cel-116.png",
+    "time": 16.34,
+    "center": 367.0,
+    "figure_height": 1152,
+    "display_scale": 1.4256298449612403,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      657,
+      320,
+      1397,
+      1600
+    ]
+  },
+  {
+    "file": "cel-117.png",
+    "time": 16.48,
+    "center": 349.0,
+    "figure_height": 1156,
+    "display_scale": 1.42069686971916,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      675,
+      316,
+      1415,
+      1600
+    ]
+  },
+  {
+    "file": "cel-118.png",
+    "time": 16.62,
+    "center": 342.0,
+    "figure_height": 1161,
+    "display_scale": 1.414578450814254,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      682,
+      300,
+      1442,
+      1600
+    ]
+  },
+  {
+    "file": "cel-119.png",
+    "time": 16.78,
+    "center": 328.0,
+    "figure_height": 1186,
+    "display_scale": 1.4235852386368093,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      696,
+      280,
+      1460,
+      1600
+    ]
+  },
+  {
+    "file": "cel-120.png",
+    "time": 16.9,
+    "center": 342.0,
+    "figure_height": 1205,
+    "display_scale": 1.4233039058062404,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      682,
+      280,
+      1374,
+      1600
+    ]
+  },
+  {
+    "file": "cel-121.png",
+    "time": 17.05,
+    "center": 293.0,
+    "figure_height": 1180,
+    "display_scale": 1.427504030830941,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      731,
+      420,
+      1279,
+      1600
+    ]
+  },
+  {
+    "file": "cel-122.png",
+    "time": 17.18,
+    "center": 516.0,
+    "figure_height": 1192,
+    "display_scale": 1.3617465236145068,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "native_single_cel",
+    "ground_y": 1600,
+    "art_box": [
+      508,
+      408,
+      1374,
+      1600
+    ]
+  },
+  {
+    "file": "cel-123.png",
+    "time": 17.3,
+    "center": 491.0,
+    "figure_height": 1057,
+    "display_scale": 1.5139375766901466,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "native_single_cel",
+    "ground_y": 1600,
+    "art_box": [
+      533,
+      486,
+      1409,
+      1600
+    ]
+  },
+  {
+    "file": "cel-124.png",
+    "time": 17.42,
+    "center": 437.0,
+    "figure_height": 1104,
+    "display_scale": 1.4286795117522446,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      587,
+      496,
+      1443,
+      1600
+    ]
+  },
+  {
+    "file": "cel-125.png",
+    "time": 17.55,
+    "center": 450.0,
+    "figure_height": 1092,
+    "display_scale": 1.4303561867366972,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      574,
+      428,
+      1486,
+      1600
+    ]
+  },
+  {
+    "file": "cel-126.png",
+    "time": 17.68,
+    "center": 447.0,
+    "figure_height": 1128,
+    "display_scale": 1.4322209606555758,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      577,
+      352,
+      1517,
+      1600
+    ]
+  },
+  {
+    "file": "cel-127.png",
+    "time": 17.82,
+    "center": 464.0,
+    "figure_height": 1140,
+    "display_scale": 1.4372939308828916,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      560,
+      416,
+      1488,
+      1600
+    ]
+  },
+  {
+    "file": "cel-128.png",
+    "time": 17.95,
+    "center": 293.0,
+    "figure_height": 1120,
+    "display_scale": 1.4424511103745443,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      731,
+      480,
+      1359,
+      1600
+    ]
+  },
+  {
+    "file": "cel-129.png",
+    "time": 18.07,
+    "center": 299.0,
+    "figure_height": 1152,
+    "display_scale": 1.4422612142304718,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      725,
+      448,
+      1249,
+      1600
+    ]
+  },
+  {
+    "file": "cel-130.png",
+    "time": 18.17,
+    "center": 270.0,
+    "figure_height": 1172,
+    "display_scale": 1.4241821939611825,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      754,
+      428,
+      1258,
+      1600
+    ]
+  },
+  {
+    "file": "cel-131.png",
+    "time": 18.25,
+    "center": 317.0,
+    "figure_height": 1258,
+    "display_scale": 1.3207352295655832,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "native_single_cel",
+    "ground_y": 1600,
+    "art_box": [
+      707,
+      342,
+      1264,
+      1600
+    ]
+  },
+  {
+    "file": "cel-132.png",
+    "time": 18.33,
+    "center": 240.0,
+    "figure_height": 1318,
+    "display_scale": 1.2722292441968954,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "native_single_cel",
+    "ground_y": 1600,
+    "art_box": [
+      784,
+      282,
+      1284,
+      1600
+    ]
+  },
+  {
+    "file": "cel-133.png",
+    "time": 18.42,
+    "center": 303.0,
+    "figure_height": 1172,
+    "display_scale": 1.4241821939611825,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      721,
+      428,
+      1205,
+      1600
+    ]
+  },
+  {
+    "file": "cel-134.png",
+    "time": 18.5,
+    "center": 320.0,
+    "figure_height": 1172,
+    "display_scale": 1.4176492481173237,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      704,
+      428,
+      1276,
+      1600
+    ]
+  },
+  {
+    "file": "cel-135.png",
+    "time": 18.58,
+    "center": 328.0,
+    "figure_height": 1168,
+    "display_scale": 1.4225042112958077,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      696,
+      432,
+      1312,
+      1600
+    ]
+  },
+  {
+    "file": "cel-136.png",
+    "time": 18.67,
+    "center": 331.0,
+    "figure_height": 1160,
+    "display_scale": 1.4191135290823265,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      693,
+      440,
+      1269,
+      1600
+    ]
+  },
+  {
+    "file": "cel-137.png",
+    "time": 18.75,
+    "center": 287.0,
+    "figure_height": 1168,
+    "display_scale": 1.415948892349744,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      737,
+      432,
+      1281,
+      1600
+    ]
+  },
+  {
+    "file": "cel-138.png",
+    "time": 18.86,
+    "center": 286.0,
+    "figure_height": 1164,
+    "display_scale": 1.4208146961035233,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      738,
+      436,
+      1310,
+      1600
+    ]
+  },
+  {
+    "file": "cel-139.png",
+    "time": 18.98,
+    "center": 315.0,
+    "figure_height": 1156,
+    "display_scale": 1.4174005892789763,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      709,
+      444,
+      1313,
+      1600
+    ]
+  },
+  {
+    "file": "cel-140.png",
+    "time": 19.08,
+    "center": 297.0,
+    "figure_height": 1140,
+    "display_scale": 1.4238612773232386,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      727,
+      384,
+      1287,
+      1600
+    ]
+  },
+  {
+    "file": "cel-141.png",
+    "time": 19.18,
+    "center": 334.0,
+    "figure_height": 1157,
+    "display_scale": 1.4227931665821079,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      690,
+      324,
+      1422,
+      1600
+    ]
+  },
+  {
+    "file": "cel-142.png",
+    "time": 19.35,
+    "center": 305.0,
+    "figure_height": 1158,
+    "display_scale": 1.4084926448692752,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      719,
+      340,
+      1363,
+      1600
+    ]
+  },
+  {
+    "file": "cel-143.png",
+    "time": 19.46,
+    "center": 281.0,
+    "figure_height": 1158,
+    "display_scale": 1.4166815555952592,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      743,
+      340,
+      1363,
+      1600
+    ]
+  },
+  {
+    "file": "cel-144.png",
+    "time": 19.57,
+    "center": 258.0,
+    "figure_height": 1160,
+    "display_scale": 1.4224137931034482,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      766,
+      340,
+      1382,
+      1600
+    ]
+  },
+  {
+    "file": "cel-145.png",
+    "time": 19.68,
+    "center": 269.0,
+    "figure_height": 1157,
+    "display_scale": 1.422003993681638,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      755,
+      340,
+      1379,
+      1600
+    ]
+  },
+  {
+    "file": "cel-146.png",
+    "time": 19.79,
+    "center": 311.0,
+    "figure_height": 1161,
+    "display_scale": 1.421188630490956,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      713,
+      340,
+      1373,
+      1600
+    ]
+  },
+  {
+    "file": "cel-147.png",
+    "time": 19.9,
+    "center": 289.0,
+    "figure_height": 1156,
+    "display_scale": 1.4232341009426082,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      735,
+      340,
+      1367,
+      1600
+    ]
+  },
+  {
+    "file": "cel-148.png",
+    "time": 20.01,
+    "center": 257.0,
+    "figure_height": 1160,
+    "display_scale": 1.4224137931034482,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      767,
+      340,
+      1379,
+      1600
+    ]
+  },
+  {
+    "file": "cel-149.png",
+    "time": 20.12,
+    "center": 265.0,
+    "figure_height": 1161,
+    "display_scale": 1.421188630490956,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      759,
+      340,
+      1383,
+      1600
+    ]
+  },
+  {
+    "file": "cel-150.png",
+    "time": 20.23,
+    "center": 291.0,
+    "figure_height": 1164,
+    "display_scale": 1.4175257731958764,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      733,
+      336,
+      1381,
+      1600
+    ]
+  },
+  {
+    "file": "cel-151.png",
+    "time": 20.34,
+    "center": 284.0,
+    "figure_height": 1165,
+    "display_scale": 1.4163090128755365,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      740,
+      336,
+      1388,
+      1600
+    ]
+  },
+  {
+    "file": "cel-152.png",
+    "time": 20.45,
+    "center": 295.0,
+    "figure_height": 1164,
+    "display_scale": 1.4175257731958764,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      729,
+      336,
+      1385,
+      1600
+    ]
+  },
+  {
+    "file": "cel-153.png",
+    "time": 20.56,
+    "center": 286.0,
+    "figure_height": 1164,
+    "display_scale": 1.4175257731958764,
+    "pixel_size": [
+      2048,
+      1728
+    ],
+    "source": "restored_4x",
+    "ground_y": 1600,
+    "art_box": [
+      738,
+      336,
+      1386,
+      1600
+    ]
+  }
+]

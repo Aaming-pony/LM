@@ -1,0 +1,74 @@
+{
+  "source": {
+    "width": 720,
+    "height": 1280,
+    "encodedFrames": 709,
+    "containerSeconds": 23.730136,
+    "videoCodec": "hevc",
+    "audioCodec": "aac"
+  },
+  "output": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "durationSeconds": 20.63,
+    "framing": "固定全身景"
+  },
+  "segments": [
+    {
+      "start": 0,
+      "end": 2,
+      "action": "起始律动，手臂展开"
+    },
+    {
+      "start": 2,
+      "end": 4,
+      "action": "单臂上举，双臂展开"
+    },
+    {
+      "start": 4,
+      "end": 6,
+      "action": "侧向踏步，摆臂过渡"
+    },
+    {
+      "start": 6,
+      "end": 8,
+      "action": "侧身抬手，转向过渡"
+    },
+    {
+      "start": 8,
+      "end": 10,
+      "action": "回落收势，屈膝抬腿"
+    },
+    {
+      "start": 10,
+      "end": 12,
+      "action": "手靠头侧，展臂过渡"
+    },
+    {
+      "start": 12,
+      "end": 14,
+      "action": "屈肘摆臂，节奏律动"
+    },
+    {
+      "start": 14,
+      "end": 16,
+      "action": "单臂高举，左右侧倾"
+    },
+    {
+      "start": 16,
+      "end": 18,
+      "action": "连续摆臂，转身准备"
+    },
+    {
+      "start": 18,
+      "end": 20.63,
+      "action": "转身回正，高举收势"
+    }
+  ],
+  "notes": [
+    "动作名称取自本次十段分镜图，实际骨骼关键帧需对照原片。",
+    "原片约 20.63 秒进入平台尾卡。根据片尾附近连续帧核对，作为精剪参考。",
+    "先用 0–2 秒验证角色骨骼、支撑脚和全身构图。"
+  ]
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>舞蹈预览</title>
+<style>
+  body { margin: 24px auto; padding: 0 16px; max-width: 960px; background: #161822; color: #f2f3fa; font: 16px system-ui; }
+  canvas { display: block; width: 100%; aspect-ratio: 16 / 9; }
+  label { display: block; margin: 16px 0; }
+  input[type=range] { width: 100%; }
+</style>
+<script type="importmap">
+{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}
+</script>
+<main>
+  <h1>舞蹈预览</h1>
+  <label>本地人物模型（GLB） <input id="model" type="file" accept=".glb"></label>
+  <p id="status" role="status">请选择带骨骼的 GLB。</p>
+  <button id="play" type="button" disabled>播放 0–2 秒样片</button>
+  <canvas id="stage" aria-label="人物全身预览"></canvas>
+  <label><output id="cue" for="time"></output><input id="time" type="range" min="0" value="0" step="0.033333333" disabled></label>
+</main>
+<script type="module" src="./preview.js"></script>
+</html>
