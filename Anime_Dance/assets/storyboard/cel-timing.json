@@ -4,7 +4,7 @@
     "time": 0.0,
     "center": 283.0,
     "figure_height": 1152,
-    "display_scale": 1.4209855420748194,
+    "display_scale": 1.3958333333333333,
     "pixel_size": [
       2048,
       1728
@@ -17,14 +17,14 @@
       1305,
       1600
     ],
-    "scale_correction": 0.992106
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-001.png",
     "time": 0.16,
     "center": 363.0,
-    "figure_height": 1156,
-    "display_scale": 1.4476775438630043,
+    "figure_height": 1154,
+    "display_scale": 1.3934142114384749,
     "pixel_size": [
       2048,
       1728
@@ -37,14 +37,14 @@
       1369,
       1600
     ],
-    "scale_correction": 1.02038
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-002.png",
     "time": 0.3,
     "center": 503.0,
     "figure_height": 1144,
-    "display_scale": 1.4506226812795275,
+    "display_scale": 1.4055944055944056,
     "pixel_size": [
       2048,
       1728
@@ -57,14 +57,14 @@
       1393,
       1600
     ],
-    "scale_correction": 1.014908
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-003.png",
     "time": 0.43,
     "center": 322.0,
     "figure_height": 1148,
-    "display_scale": 1.514950946092438,
+    "display_scale": 1.4006968641114983,
     "pixel_size": [
       2048,
       1728
@@ -77,14 +77,14 @@
       1402,
       1600
     ],
-    "scale_correction": 1.060407
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-004.png",
     "time": 0.55,
     "center": 345.0,
-    "figure_height": 1144,
-    "display_scale": 1.341202739776725,
+    "figure_height": 1143,
+    "display_scale": 1.4068241469816274,
     "pixel_size": [
       2048,
       1728
@@ -97,14 +97,14 @@
       1343,
       1600
     ],
-    "scale_correction": 0.941206
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-005.png",
     "time": 0.65,
     "center": 307.0,
     "figure_height": 1140,
-    "display_scale": 1.3730762297765344,
+    "display_scale": 1.4105263157894736,
     "pixel_size": [
       2048,
       1728
@@ -117,14 +117,14 @@
       1449,
       1600
     ],
-    "scale_correction": 0.957295
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-006.png",
     "time": 0.74,
     "center": 328.0,
     "figure_height": 1164,
-    "display_scale": 1.3711092037146364,
+    "display_scale": 1.3814432989690721,
     "pixel_size": [
       2048,
       1728
@@ -137,14 +137,14 @@
       1500,
       1600
     ],
-    "scale_correction": 0.967255
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-007.png",
     "time": 0.8,
     "center": 432.0,
     "figure_height": 1164,
-    "display_scale": 1.419003286291885,
+    "display_scale": 1.3814432989690721,
     "pixel_size": [
       2048,
       1728
@@ -157,14 +157,14 @@
       1468,
       1600
     ],
-    "scale_correction": 1.001042
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-008.png",
     "time": 0.88,
     "center": 465.0,
     "figure_height": 1160,
-    "display_scale": 1.421087126414157,
+    "display_scale": 1.3862068965517242,
     "pixel_size": [
       2048,
       1728
@@ -177,14 +177,14 @@
       1455,
       1600
     ],
-    "scale_correction": 0.999067
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-009.png",
     "time": 0.96,
     "center": 419.0,
-    "figure_height": 1422,
-    "display_scale": 1.0945177549659044,
+    "figure_height": 1423,
+    "display_scale": 1.130007027406887,
     "pixel_size": [
       2048,
       1728
@@ -197,14 +197,14 @@
       1379,
       1600
     ],
-    "scale_correction": 0.948975
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-010.png",
     "time": 1.06,
     "center": 350.0,
     "figure_height": 1160,
-    "display_scale": 1.430756125401682,
+    "display_scale": 1.3862068965517242,
     "pixel_size": [
       2048,
       1728
@@ -217,14 +217,14 @@
       1298,
       1600
     ],
-    "scale_correction": 1.002853
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-011.png",
     "time": 1.17,
     "center": 517.0,
     "figure_height": 1160,
-    "display_scale": 1.4840476103437679,
+    "display_scale": 1.3862068965517242,
     "pixel_size": [
       2048,
       1728
@@ -237,14 +237,14 @@
       1291,
       1600
     ],
-    "scale_correction": 1.040207
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-012.png",
     "time": 1.3,
     "center": 566.0,
-    "figure_height": 1180,
-    "display_scale": 1.4480545310344877,
+    "figure_height": 1171,
+    "display_scale": 1.3731853116994022,
     "pixel_size": [
       2048,
       1728
@@ -257,14 +257,14 @@
       1402,
       1600
     ],
-    "scale_correction": 0.979681
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-013.png",
     "time": 1.43,
     "center": 591.0,
-    "figure_height": 1188,
-    "display_scale": 1.4318471568908953,
+    "figure_height": 1179,
+    "display_scale": 1.3638676844783715,
     "pixel_size": [
       2048,
       1728
@@ -277,14 +277,14 @@
       1437,
       1600
     ],
-    "scale_correction": 1.01568
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-014.png",
     "time": 1.58,
     "center": 395.0,
-    "figure_height": 1184,
-    "display_scale": 1.4260775034666509,
+    "figure_height": 1178,
+    "display_scale": 1.365025466893039,
     "pixel_size": [
       2048,
       1728
@@ -297,14 +297,14 @@
       1373,
       1600
     ],
-    "scale_correction": 1.008181
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-015.png",
     "time": 1.72,
     "center": 259.0,
-    "figure_height": 1196,
-    "display_scale": 1.4355037297936988,
+    "figure_height": 1189,
+    "display_scale": 1.3523969722455844,
     "pixel_size": [
       2048,
       1728
@@ -317,14 +317,14 @@
       1321,
       1600
     ],
-    "scale_correction": 1.0191
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-016.png",
     "time": 1.89,
     "center": 337.0,
-    "figure_height": 1192,
-    "display_scale": 1.613538695111788,
+    "figure_height": 1190,
+    "display_scale": 1.3512605042016808,
     "pixel_size": [
       2048,
       1728
@@ -337,14 +337,14 @@
       1235,
       1600
     ],
-    "scale_correction": 1.141661
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-017.png",
     "time": 2.0,
     "center": 242.0,
-    "figure_height": 1196,
-    "display_scale": 1.4399088453497482,
+    "figure_height": 1191,
+    "display_scale": 1.350125944584383,
     "pixel_size": [
       2048,
       1728
@@ -357,14 +357,14 @@
       1242,
       1600
     ],
-    "scale_correction": 1.01923
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-018.png",
     "time": 2.13,
     "center": 280.0,
-    "figure_height": 1259,
-    "display_scale": 1.4611453524701472,
+    "figure_height": 1138,
+    "display_scale": 1.4130052724077329,
     "pixel_size": [
       2048,
       1728
@@ -377,14 +377,14 @@
       1276,
       1600
     ],
-    "scale_correction": 1.042868
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-019.png",
     "time": 2.38,
     "center": 304.0,
-    "figure_height": 1235,
-    "display_scale": 1.4481588537125947,
+    "figure_height": 1135,
+    "display_scale": 1.4167400881057268,
     "pixel_size": [
       2048,
       1728
@@ -397,14 +397,14 @@
       1280,
       1600
     ],
-    "scale_correction": 1.049265
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-020.png",
     "time": 2.56,
     "center": 309.0,
-    "figure_height": 1212,
-    "display_scale": 1.4693163435760654,
+    "figure_height": 1139,
+    "display_scale": 1.411764705882353,
     "pixel_size": [
       2048,
       1728
@@ -417,14 +417,14 @@
       1315,
       1600
     ],
-    "scale_correction": 1.038729
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-021.png",
     "time": 2.73,
     "center": 353.0,
-    "figure_height": 1151,
-    "display_scale": 1.4469899503547032,
+    "figure_height": 1146,
+    "display_scale": 1.4031413612565444,
     "pixel_size": [
       2048,
       1728
@@ -437,14 +437,14 @@
       1307,
       1600
     ],
-    "scale_correction": 1.031059
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-022.png",
     "time": 2.94,
     "center": 355.0,
-    "figure_height": 1152,
-    "display_scale": 1.4568973721556673,
+    "figure_height": 1149,
+    "display_scale": 1.3994778067885119,
     "pixel_size": [
       2048,
       1728
@@ -457,14 +457,14 @@
       1277,
       1600
     ],
-    "scale_correction": 1.039021
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-023.png",
     "time": 3.18,
     "center": 559.0,
-    "figure_height": 1148,
-    "display_scale": 1.395392903469029,
+    "figure_height": 1146,
+    "display_scale": 1.4031413612565444,
     "pixel_size": [
       2048,
       1728
@@ -477,14 +477,14 @@
       1569,
       1600
     ],
-    "scale_correction": 0.991702
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-024.png",
     "time": 3.32,
     "center": 488.0,
     "figure_height": 1156,
-    "display_scale": 1.3814013893061718,
+    "display_scale": 1.3910034602076125,
     "pixel_size": [
       2048,
       1728
@@ -497,14 +497,14 @@
       1584,
       1600
     ],
-    "scale_correction": 0.963573
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-025.png",
     "time": 3.49,
     "center": 410.0,
-    "figure_height": 1160,
-    "display_scale": 1.425109887488184,
+    "figure_height": 1157,
+    "display_scale": 1.3898012100259292,
     "pixel_size": [
       2048,
       1728
@@ -517,14 +517,14 @@
       1398,
       1600
     ],
-    "scale_correction": 1.001895
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-026.png",
     "time": 3.64,
     "center": 262.0,
-    "figure_height": 1160,
-    "display_scale": 1.5306817248040296,
+    "figure_height": 1158,
+    "display_scale": 1.38860103626943,
     "pixel_size": [
       2048,
       1728
@@ -537,14 +537,14 @@
       1310,
       1600
     ],
-    "scale_correction": 1.076116
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-027.png",
     "time": 3.78,
     "center": 317.0,
     "figure_height": 1152,
-    "display_scale": 1.4643396414404077,
+    "display_scale": 1.3958333333333333,
     "pixel_size": [
       2048,
       1728
@@ -557,14 +557,14 @@
       1327,
       1600
     ],
-    "scale_correction": 1.026899
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-028.png",
     "time": 3.93,
     "center": 340.0,
     "figure_height": 1156,
-    "display_scale": 1.431826027164086,
+    "display_scale": 1.3910034602076125,
     "pixel_size": [
       2048,
       1728
@@ -577,14 +577,14 @@
       1324,
       1600
     ],
-    "scale_correction": 1.003146
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-029.png",
     "time": 4.08,
     "center": 375.0,
-    "figure_height": 1168,
-    "display_scale": 1.3558976010066797,
+    "figure_height": 1166,
+    "display_scale": 1.379073756432247,
     "pixel_size": [
       2048,
       1728
@@ -597,14 +597,14 @@
       1445,
       1600
     ],
-    "scale_correction": 0.951429
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-030.png",
     "time": 4.22,
     "center": 403.0,
-    "figure_height": 1176,
-    "display_scale": 1.3094518067700782,
+    "figure_height": 1173,
+    "display_scale": 1.370843989769821,
     "pixel_size": [
       2048,
       1728
@@ -617,14 +617,14 @@
       1477,
       1600
     ],
-    "scale_correction": 0.921109
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-031.png",
     "time": 4.37,
     "center": 337.0,
-    "figure_height": 1169,
-    "display_scale": 1.3763841851848426,
+    "figure_height": 1166,
+    "display_scale": 1.379073756432247,
     "pixel_size": [
       2048,
       1728
@@ -637,14 +637,14 @@
       1355,
       1600
     ],
-    "scale_correction": 0.966631
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-032.png",
     "time": 4.51,
     "center": 358.0,
-    "figure_height": 1161,
-    "display_scale": 1.4146071058999492,
+    "figure_height": 1158,
+    "display_scale": 1.38860103626943,
     "pixel_size": [
       2048,
       1728
@@ -657,14 +657,14 @@
       1294,
       1600
     ],
-    "scale_correction": 0.999773
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-033.png",
     "time": 4.67,
     "center": 363.0,
-    "figure_height": 1154,
-    "display_scale": 1.4655526088199784,
+    "figure_height": 1151,
+    "display_scale": 1.3970460469157255,
     "pixel_size": [
       2048,
       1728
@@ -677,14 +677,14 @@
       1325,
       1600
     ],
-    "scale_correction": 1.03411
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-034.png",
     "time": 4.82,
     "center": 357.0,
-    "figure_height": 1164,
-    "display_scale": 1.5385861243078685,
+    "figure_height": 1162,
+    "display_scale": 1.3838209982788297,
     "pixel_size": [
       2048,
       1728
@@ -697,14 +697,14 @@
       1267,
       1600
     ],
-    "scale_correction": 1.085403
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-035.png",
     "time": 4.97,
     "center": 320.0,
-    "figure_height": 1160,
-    "display_scale": 1.4784922201683657,
+    "figure_height": 1158,
+    "display_scale": 1.38860103626943,
     "pixel_size": [
       2048,
       1728
@@ -717,14 +717,14 @@
       1348,
       1600
     ],
-    "scale_correction": 1.039425
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-036.png",
     "time": 5.12,
     "center": 302.0,
-    "figure_height": 1168,
-    "display_scale": 1.446992310555783,
+    "figure_height": 1166,
+    "display_scale": 1.379073756432247,
     "pixel_size": [
       2048,
       1728
@@ -737,14 +737,14 @@
       1306,
       1600
     ],
-    "scale_correction": 1.010935
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-037.png",
     "time": 5.26,
     "center": 285.0,
-    "figure_height": 1164,
-    "display_scale": 1.3900668225260526,
+    "figure_height": 1161,
+    "display_scale": 1.3850129198966408,
     "pixel_size": [
       2048,
       1728
@@ -757,14 +757,14 @@
       1323,
       1600
     ],
-    "scale_correction": 0.972065
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-038.png",
     "time": 5.42,
     "center": 295.0,
-    "figure_height": 1168,
-    "display_scale": 1.3675004906246764,
+    "figure_height": 1164,
+    "display_scale": 1.3814432989690721,
     "pixel_size": [
       2048,
       1728
@@ -777,14 +777,14 @@
       1257,
       1600
     ],
-    "scale_correction": 0.963779
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-039.png",
     "time": 5.58,
     "center": 298.0,
-    "figure_height": 1152,
-    "display_scale": 1.3484308949898254,
+    "figure_height": 1150,
+    "display_scale": 1.3982608695652174,
     "pixel_size": [
       2048,
       1728
@@ -797,14 +797,14 @@
       1258,
       1600
     ],
-    "scale_correction": 0.945616
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-040.png",
     "time": 5.73,
     "center": 308.0,
-    "figure_height": 1148,
-    "display_scale": 1.3535438145828513,
+    "figure_height": 1147,
+    "display_scale": 1.4019180470793373,
     "pixel_size": [
       2048,
       1728
@@ -817,14 +817,14 @@
       1352,
       1600
     ],
-    "scale_correction": 0.950109
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-041.png",
     "time": 5.88,
     "center": 276.0,
-    "figure_height": 1176,
-    "display_scale": 1.3636895435320497,
+    "figure_height": 1157,
+    "display_scale": 1.3898012100259292,
     "pixel_size": [
       2048,
       1728
@@ -837,14 +837,14 @@
       1320,
       1600
     ],
-    "scale_correction": 0.971939
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-042.png",
     "time": 6.02,
     "center": 326.0,
-    "figure_height": 1173,
-    "display_scale": 1.2112972016271613,
+    "figure_height": 1145,
+    "display_scale": 1.4043668122270743,
     "pixel_size": [
       2048,
       1728
@@ -857,14 +857,14 @@
       1302,
       1600
     ],
-    "scale_correction": 0.864932
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-043.png",
     "time": 6.16,
     "center": 345.0,
-    "figure_height": 1148,
-    "display_scale": 1.3120329562788533,
+    "figure_height": 1145,
+    "display_scale": 1.4043668122270743,
     "pixel_size": [
       2048,
       1728
@@ -877,14 +877,14 @@
       1299,
       1600
     ],
-    "scale_correction": 0.920971
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-044.png",
     "time": 6.28,
     "center": 307.0,
-    "figure_height": 1220,
-    "display_scale": 1.3611314414298195,
+    "figure_height": 1157,
+    "display_scale": 1.3898012100259292,
     "pixel_size": [
       2048,
       1728
@@ -897,14 +897,14 @@
       1325,
       1600
     ],
-    "scale_correction": 0.959897
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-045.png",
     "time": 6.4,
     "center": 246.0,
-    "figure_height": 1204,
-    "display_scale": 1.3547757039555028,
+    "figure_height": 1137,
+    "display_scale": 1.4142480211081794,
     "pixel_size": [
       2048,
       1728
@@ -917,14 +917,14 @@
       1322,
       1600
     ],
-    "scale_correction": 0.959003
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-046.png",
     "time": 6.51,
     "center": 283.0,
-    "figure_height": 1140,
-    "display_scale": 1.3759016018367645,
+    "figure_height": 1137,
+    "display_scale": 1.4142480211081794,
     "pixel_size": [
       2048,
       1728
@@ -937,14 +937,14 @@
       1325,
       1600
     ],
-    "scale_correction": 0.967674
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-047.png",
     "time": 6.61,
     "center": 277.0,
     "figure_height": 1156,
-    "display_scale": 1.382463665875334,
+    "display_scale": 1.3910034602076125,
     "pixel_size": [
       2048,
       1728
@@ -957,14 +957,14 @@
       1355,
       1600
     ],
-    "scale_correction": 0.972848
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-048.png",
     "time": 6.74,
     "center": 234.0,
-    "figure_height": 1160,
-    "display_scale": 1.3809351924902167,
+    "figure_height": 1159,
+    "display_scale": 1.3874029335634168,
     "pixel_size": [
       2048,
       1728
@@ -977,14 +977,14 @@
       1294,
       1600
     ],
-    "scale_correction": 0.975006
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-049.png",
     "time": 6.86,
     "center": 257.0,
-    "figure_height": 1160,
-    "display_scale": 1.4205975214140647,
+    "figure_height": 1158,
+    "display_scale": 1.38860103626943,
     "pixel_size": [
       2048,
       1728
@@ -997,14 +997,14 @@
       1211,
       1600
     ],
-    "scale_correction": 0.998723
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-050.png",
     "time": 6.99,
     "center": 231.0,
     "figure_height": 1160,
-    "display_scale": 1.429666195845058,
+    "display_scale": 1.3862068965517242,
     "pixel_size": [
       2048,
       1728
@@ -1017,14 +1017,14 @@
       1217,
       1600
     ],
-    "scale_correction": 1.005099
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-051.png",
     "time": 7.13,
     "center": 250.0,
     "figure_height": 1160,
-    "display_scale": 1.657051282051282,
+    "display_scale": 1.3862068965517242,
     "pixel_size": [
       2048,
       1728
@@ -1037,14 +1037,14 @@
       1210,
       1600
     ],
-    "scale_correction": 1.16
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-052.png",
     "time": 7.26,
     "center": 280.0,
-    "figure_height": 1160,
-    "display_scale": 1.440158874289265,
+    "figure_height": 1159,
+    "display_scale": 1.3874029335634168,
     "pixel_size": [
       2048,
       1728
@@ -1057,14 +1057,14 @@
       1224,
       1600
     ],
-    "scale_correction": 1.012475
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-053.png",
     "time": 7.41,
     "center": 316.0,
     "figure_height": 1160,
-    "display_scale": 1.4512962252109034,
+    "display_scale": 1.3862068965517242,
     "pixel_size": [
       2048,
       1728
@@ -1077,14 +1077,14 @@
       1304,
       1600
     ],
-    "scale_correction": 1.020305
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-054.png",
     "time": 7.55,
     "center": 295.0,
     "figure_height": 1156,
-    "display_scale": 1.4515271186012486,
+    "display_scale": 1.3910034602076125,
     "pixel_size": [
       2048,
       1728
@@ -1097,14 +1097,14 @@
       1277,
       1600
     ],
-    "scale_correction": 1.021313
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-055.png",
     "time": 7.68,
     "center": 268.0,
     "figure_height": 1152,
-    "display_scale": 1.6072735696787632,
+    "display_scale": 1.3958333333333333,
     "pixel_size": [
       2048,
       1728
@@ -1117,14 +1117,14 @@
       1236,
       1600
     ],
-    "scale_correction": 1.126985
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-056.png",
     "time": 7.84,
     "center": 244.0,
-    "figure_height": 1157,
-    "display_scale": 1.529346237938631,
+    "figure_height": 1154,
+    "display_scale": 1.3934142114384749,
     "pixel_size": [
       2048,
       1728
@@ -1137,14 +1137,14 @@
       1244,
       1600
     ],
-    "scale_correction": 1.081641
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-057.png",
     "time": 7.99,
     "center": 267.0,
-    "figure_height": 1160,
-    "display_scale": 1.54126848407468,
+    "figure_height": 1155,
+    "display_scale": 1.3922077922077922,
     "pixel_size": [
       2048,
       1728
@@ -1157,14 +1157,14 @@
       1245,
       1600
     ],
-    "scale_correction": 1.092899
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-058.png",
     "time": 8.14,
     "center": 223.0,
-    "figure_height": 1156,
-    "display_scale": 1.540274695001253,
+    "figure_height": 1155,
+    "display_scale": 1.3922077922077922,
     "pixel_size": [
       2048,
       1728
@@ -1177,14 +1177,14 @@
       1265,
       1600
     ],
-    "scale_correction": 1.088429
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-059.png",
     "time": 8.27,
     "center": 226.0,
-    "figure_height": 1152,
-    "display_scale": 1.5048228469595186,
+    "figure_height": 1150,
+    "display_scale": 1.3982608695652174,
     "pixel_size": [
       2048,
       1728
@@ -1197,14 +1197,14 @@
       1270,
       1600
     ],
-    "scale_correction": 1.064285
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-060.png",
     "time": 8.41,
     "center": 250.0,
-    "figure_height": 1160,
-    "display_scale": 1.4450081297398254,
+    "figure_height": 1157,
+    "display_scale": 1.3898012100259292,
     "pixel_size": [
       2048,
       1728
@@ -1217,14 +1217,14 @@
       1234,
       1600
     ],
-    "scale_correction": 1.020245
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-061.png",
     "time": 8.56,
     "center": 278.0,
-    "figure_height": 1164,
-    "display_scale": 1.62434992359612,
+    "figure_height": 1160,
+    "display_scale": 1.3862068965517242,
     "pixel_size": [
       2048,
       1728
@@ -1237,14 +1237,14 @@
       1258,
       1600
     ],
-    "scale_correction": 1.145905
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-062.png",
     "time": 8.71,
     "center": 271.0,
-    "figure_height": 1164,
-    "display_scale": 1.505961471904214,
+    "figure_height": 1162,
+    "display_scale": 1.3838209982788297,
     "pixel_size": [
       2048,
       1728
@@ -1257,14 +1257,14 @@
       1241,
       1600
     ],
-    "scale_correction": 1.057867
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-063.png",
     "time": 8.85,
     "center": 253.0,
-    "figure_height": 1168,
-    "display_scale": 1.4590853037849258,
+    "figure_height": 1164,
+    "display_scale": 1.3814432989690721,
     "pixel_size": [
       2048,
       1728
@@ -1277,14 +1277,14 @@
       1259,
       1600
     ],
-    "scale_correction": 1.02846
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-064.png",
     "time": 9.0,
     "center": 248.0,
-    "figure_height": 1164,
-    "display_scale": 1.6029833731358178,
+    "figure_height": 1161,
+    "display_scale": 1.3850129198966408,
     "pixel_size": [
       2048,
       1728
@@ -1297,14 +1297,14 @@
       1236,
       1600
     ],
-    "scale_correction": 1.130832
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-065.png",
     "time": 9.13,
     "center": 262.0,
-    "figure_height": 1160,
-    "display_scale": 1.6379979187627418,
+    "figure_height": 1157,
+    "display_scale": 1.3898012100259292,
     "pixel_size": [
       2048,
       1728
@@ -1317,14 +1317,14 @@
       1250,
       1600
     ],
-    "scale_correction": 1.151562
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-066.png",
     "time": 9.29,
     "center": 291.0,
-    "figure_height": 1172,
-    "display_scale": 1.4831855610250497,
+    "figure_height": 1170,
+    "display_scale": 1.3743589743589744,
     "pixel_size": [
       2048,
       1728
@@ -1337,14 +1337,14 @@
       1225,
       1600
     ],
-    "scale_correction": 1.040176
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-067.png",
     "time": 9.43,
     "center": 302.0,
-    "figure_height": 1156,
-    "display_scale": 1.592624963416768,
+    "figure_height": 1154,
+    "display_scale": 1.3934142114384749,
     "pixel_size": [
       2048,
       1728
@@ -1357,14 +1357,14 @@
       1242,
       1600
     ],
-    "scale_correction": 1.111055
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-068.png",
     "time": 9.58,
     "center": 276.0,
     "figure_height": 1156,
-    "display_scale": 1.4984866515029778,
+    "display_scale": 1.3910034602076125,
     "pixel_size": [
       2048,
       1728
@@ -1377,14 +1377,14 @@
       1192,
       1600
     ],
-    "scale_correction": 1.045381
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-069.png",
     "time": 9.72,
     "center": 237.0,
-    "figure_height": 1156,
-    "display_scale": 1.2953959839947675,
+    "figure_height": 1154,
+    "display_scale": 1.3934142114384749,
     "pixel_size": [
       2048,
       1728
@@ -1397,14 +1397,14 @@
       1251,
       1600
     ],
-    "scale_correction": 0.911457
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-070.png",
     "time": 9.86,
     "center": 247.0,
-    "figure_height": 1152,
-    "display_scale": 1.3703660055504254,
+    "figure_height": 1146,
+    "display_scale": 1.4031413612565444,
     "pixel_size": [
       2048,
       1728
@@ -1417,14 +1417,14 @@
       1237,
       1600
     ],
-    "scale_correction": 0.956765
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-071.png",
     "time": 10.01,
     "center": 348.0,
-    "figure_height": 1164,
-    "display_scale": 1.3907894315634746,
+    "figure_height": 1158,
+    "display_scale": 1.38860103626943,
     "pixel_size": [
       2048,
       1728
@@ -1437,14 +1437,14 @@
       1296,
       1600
     ],
-    "scale_correction": 0.976964
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-072.png",
     "time": 10.14,
     "center": 301.0,
     "figure_height": 1140,
-    "display_scale": 1.4213314038805518,
+    "display_scale": 1.4105263157894736,
     "pixel_size": [
       2048,
       1728
@@ -1457,14 +1457,14 @@
       1183,
       1600
     ],
-    "scale_correction": 0.995463
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-073.png",
     "time": 10.25,
     "center": 274.0,
     "figure_height": 1144,
-    "display_scale": 1.3224764437881078,
+    "display_scale": 1.4055944055944056,
     "pixel_size": [
       2048,
       1728
@@ -1477,14 +1477,14 @@
       1222,
       1600
     ],
-    "scale_correction": 0.925253
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-074.png",
     "time": 10.36,
     "center": 253.0,
     "figure_height": 1140,
-    "display_scale": 1.3215335895071,
+    "display_scale": 1.4105263157894736,
     "pixel_size": [
       2048,
       1728
@@ -1497,14 +1497,14 @@
       1307,
       1600
     ],
-    "scale_correction": 0.925567
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-075.png",
     "time": 10.5,
     "center": 239.0,
-    "figure_height": 1136,
-    "display_scale": 1.4229101202788283,
+    "figure_height": 1132,
+    "display_scale": 1.4204946996466432,
     "pixel_size": [
       2048,
       1728
@@ -1517,14 +1517,14 @@
       1321,
       1600
     ],
-    "scale_correction": 0.997627
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-076.png",
     "time": 10.65,
     "center": 239.0,
-    "figure_height": 1121,
-    "display_scale": 1.4084254074700866,
+    "figure_height": 1115,
+    "display_scale": 1.442152466367713,
     "pixel_size": [
       2048,
       1728
@@ -1537,14 +1537,14 @@
       1365,
       1600
     ],
-    "scale_correction": 0.992647
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-077.png",
     "time": 10.81,
     "center": 281.0,
-    "figure_height": 1271,
-    "display_scale": 1.3164777421544556,
+    "figure_height": 1100,
+    "display_scale": 1.461818181818182,
     "pixel_size": [
       2048,
       1728
@@ -1557,14 +1557,14 @@
       1247,
       1600
     ],
-    "scale_correction": 1.000566
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-078.png",
     "time": 10.99,
     "center": 340.0,
-    "figure_height": 1240,
-    "display_scale": 1.4399559605547918,
+    "figure_height": 1136,
+    "display_scale": 1.4154929577464788,
     "pixel_size": [
       2048,
       1728
@@ -1577,14 +1577,14 @@
       1248,
       1600
     ],
-    "scale_correction": 1.005176
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-079.png",
     "time": 11.15,
     "center": 282.0,
     "figure_height": 1160,
-    "display_scale": 1.4397424300694601,
+    "display_scale": 1.3862068965517242,
     "pixel_size": [
       2048,
       1728
@@ -1597,14 +1597,14 @@
       1318,
       1600
     ],
-    "scale_correction": 1.003145
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-080.png",
     "time": 11.29,
     "center": 288.0,
-    "figure_height": 1160,
-    "display_scale": 1.4602293961355564,
+    "figure_height": 1156,
+    "display_scale": 1.3910034602076125,
     "pixel_size": [
       2048,
       1728
@@ -1617,14 +1617,14 @@
       1360,
       1600
     ],
-    "scale_correction": 1.026586
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-081.png",
     "time": 11.44,
     "center": 449.0,
-    "figure_height": 1152,
-    "display_scale": 1.5094030069663753,
+    "figure_height": 1151,
+    "display_scale": 1.3970460469157255,
     "pixel_size": [
       2048,
       1728
@@ -1637,14 +1637,14 @@
       1467,
       1600
     ],
-    "scale_correction": 1.058606
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-082.png",
     "time": 11.59,
     "center": 447.0,
-    "figure_height": 1152,
-    "display_scale": 1.4572937552367504,
+    "figure_height": 1151,
+    "display_scale": 1.3970460469157255,
     "pixel_size": [
       2048,
       1728
@@ -1657,14 +1657,14 @@
       1513,
       1600
     ],
-    "scale_correction": 1.017456
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-083.png",
     "time": 11.74,
     "center": 353.0,
     "figure_height": 1362,
-    "display_scale": 1.1917094930207806,
+    "display_scale": 1.1806167400881058,
     "pixel_size": [
       2048,
       1728
@@ -1677,14 +1677,14 @@
       1358,
       1600
     ],
-    "scale_correction": 0.983702
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-084.png",
     "time": 11.89,
     "center": 257.0,
     "figure_height": 1216,
-    "display_scale": 1.347328050083732,
+    "display_scale": 1.3223684210526316,
     "pixel_size": [
       2048,
       1728
@@ -1697,14 +1697,14 @@
       1351,
       1600
     ],
-    "scale_correction": 0.979701
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-085.png",
     "time": 12.04,
     "center": 502.0,
     "figure_height": 1216,
-    "display_scale": 1.3198344665724353,
+    "display_scale": 1.3223684210526316,
     "pixel_size": [
       2048,
       1728
@@ -1717,14 +1717,14 @@
       1490,
       1600
     ],
-    "scale_correction": 0.968316
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-086.png",
     "time": 12.18,
     "center": 380.0,
     "figure_height": 1208,
-    "display_scale": 1.3404580553604786,
+    "display_scale": 1.3311258278145695,
     "pixel_size": [
       2048,
       1728
@@ -1737,14 +1737,14 @@
       1384,
       1600
     ],
-    "scale_correction": 0.972615
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-087.png",
     "time": 12.31,
     "center": 513.0,
-    "figure_height": 1204,
-    "display_scale": 1.3423289979837905,
+    "figure_height": 1206,
+    "display_scale": 1.3333333333333333,
     "pixel_size": [
       2048,
       1728
@@ -1757,14 +1757,14 @@
       1475,
       1600
     ],
-    "scale_correction": 0.979493
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-088.png",
     "time": 12.47,
     "center": 460.0,
     "figure_height": 1220,
-    "display_scale": 1.3330719541331468,
+    "display_scale": 1.318032786885246,
     "pixel_size": [
       2048,
       1728
@@ -1777,14 +1777,14 @@
       1436,
       1600
     ],
-    "scale_correction": 0.972523
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-089.png",
     "time": 12.61,
     "center": 412.0,
     "figure_height": 1208,
-    "display_scale": 1.3532429247838254,
+    "display_scale": 1.3311258278145695,
     "pixel_size": [
       2048,
       1728
@@ -1797,14 +1797,14 @@
       1380,
       1600
     ],
-    "scale_correction": 0.981892
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-090.png",
     "time": 12.76,
     "center": 331.0,
     "figure_height": 1196,
-    "display_scale": 1.397206480143263,
+    "display_scale": 1.3444816053511706,
     "pixel_size": [
       2048,
       1728
@@ -1817,14 +1817,14 @@
       1317,
       1600
     ],
-    "scale_correction": 1.012763
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-091.png",
     "time": 12.91,
     "center": 517.0,
     "figure_height": 1192,
-    "display_scale": 1.3921252575657819,
+    "display_scale": 1.348993288590604,
     "pixel_size": [
       2048,
       1728
@@ -1837,14 +1837,14 @@
       1463,
       1600
     ],
-    "scale_correction": 1.010256
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-092.png",
     "time": 13.04,
     "center": 529.0,
     "figure_height": 1196,
-    "display_scale": 1.3994415069815647,
+    "display_scale": 1.3444816053511706,
     "pixel_size": [
       2048,
       1728
@@ -1857,14 +1857,14 @@
       1491,
       1600
     ],
-    "scale_correction": 1.014383
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-093.png",
     "time": 13.19,
     "center": 318.0,
     "figure_height": 1188,
-    "display_scale": 1.4324581703914085,
+    "display_scale": 1.3535353535353536,
     "pixel_size": [
       2048,
       1728
@@ -1877,14 +1877,14 @@
       1286,
       1600
     ],
-    "scale_correction": 1.036037
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-094.png",
     "time": 13.32,
     "center": 400.0,
-    "figure_height": 1238,
-    "display_scale": 1.3740921445960763,
+    "figure_height": 1237,
+    "display_scale": 1.299919159256265,
     "pixel_size": [
       2048,
       1728
@@ -1897,14 +1897,14 @@
       1370,
       1600
     ],
-    "scale_correction": 1.054741
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-095.png",
     "time": 13.42,
     "center": 522.0,
     "figure_height": 1184,
-    "display_scale": 1.479422740103567,
+    "display_scale": 1.3581081081081081,
     "pixel_size": [
       2048,
       1728
@@ -1917,14 +1917,14 @@
       1426,
       1600
     ],
-    "scale_correction": 1.081077
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-096.png",
     "time": 13.53,
     "center": 428.0,
     "figure_height": 1120,
-    "display_scale": 1.4645097910289242,
+    "display_scale": 1.4357142857142857,
     "pixel_size": [
       2048,
       1728
@@ -1937,14 +1937,14 @@
       1476,
       1600
     ],
-    "scale_correction": 1.027546
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-097.png",
     "time": 13.67,
     "center": 349.0,
     "figure_height": 1140,
-    "display_scale": 1.4556500715620533,
+    "display_scale": 1.4105263157894736,
     "pixel_size": [
       2048,
       1728
@@ -1957,14 +1957,14 @@
       1371,
       1600
     ],
-    "scale_correction": 1.019954
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-098.png",
     "time": 13.81,
     "center": 299.0,
-    "figure_height": 1180,
-    "display_scale": 1.3670341332406957,
+    "figure_height": 1178,
+    "display_scale": 1.365025466893039,
     "pixel_size": [
       2048,
       1728
@@ -1977,14 +1977,14 @@
       1317,
       1600
     ],
-    "scale_correction": 0.968626
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-099.png",
     "time": 13.95,
     "center": 271.0,
-    "figure_height": 1174,
-    "display_scale": 1.3137392651929138,
+    "figure_height": 1173,
+    "display_scale": 1.370843989769821,
     "pixel_size": [
       2048,
       1728
@@ -1997,14 +1997,14 @@
       1257,
       1600
     ],
-    "scale_correction": 0.921882
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-100.png",
     "time": 14.09,
     "center": 320.0,
-    "figure_height": 1196,
-    "display_scale": 1.3520660098983308,
+    "figure_height": 1191,
+    "display_scale": 1.350125944584383,
     "pixel_size": [
       2048,
       1728
@@ -2017,14 +2017,14 @@
       1200,
       1600
     ],
-    "scale_correction": 0.953435
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-101.png",
     "time": 14.23,
     "center": 235.0,
-    "figure_height": 1255,
-    "display_scale": 1.424560697593112,
+    "figure_height": 1097,
+    "display_scale": 1.4658158614402916,
     "pixel_size": [
       2048,
       1728
@@ -2037,14 +2037,14 @@
       1249,
       1600
     ],
-    "scale_correction": 0.966634
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-102.png",
     "time": 14.37,
     "center": 269.0,
-    "figure_height": 1267,
-    "display_scale": 1.4791250268025766,
+    "figure_height": 1118,
+    "display_scale": 1.4382826475849733,
     "pixel_size": [
       2048,
       1728
@@ -2057,14 +2057,14 @@
       1247,
       1600
     ],
-    "scale_correction": 1.034723
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-103.png",
     "time": 14.51,
     "center": 294.0,
     "figure_height": 1200,
-    "display_scale": 1.346864810575247,
+    "display_scale": 1.34,
     "pixel_size": [
       2048,
       1728
@@ -2077,14 +2077,14 @@
       1238,
       1600
     ],
-    "scale_correction": 0.940182
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-104.png",
     "time": 14.66,
     "center": 314.0,
     "figure_height": 1200,
-    "display_scale": 1.3626318073801476,
+    "display_scale": 1.34,
     "pixel_size": [
       2048,
       1728
@@ -2097,14 +2097,14 @@
       1250,
       1600
     ],
-    "scale_correction": 0.955453
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-105.png",
     "time": 14.8,
     "center": 241.0,
     "figure_height": 1188,
-    "display_scale": 1.3621475476358151,
+    "display_scale": 1.3535353535353536,
     "pixel_size": [
       2048,
       1728
@@ -2117,14 +2117,14 @@
       1271,
       1600
     ],
-    "scale_correction": 0.95412
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-106.png",
     "time": 14.94,
     "center": 248.0,
-    "figure_height": 1180,
-    "display_scale": 1.4996854292942574,
+    "figure_height": 1178,
+    "display_scale": 1.365025466893039,
     "pixel_size": [
       2048,
       1728
@@ -2137,14 +2137,14 @@
       1296,
       1600
     ],
-    "scale_correction": 1.057743
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-107.png",
     "time": 15.08,
     "center": 249.0,
-    "figure_height": 1180,
-    "display_scale": 1.4646932215737947,
+    "figure_height": 1178,
+    "display_scale": 1.365025466893039,
     "pixel_size": [
       2048,
       1728
@@ -2157,14 +2157,14 @@
       1339,
       1600
     ],
-    "scale_correction": 1.028346
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-108.png",
     "time": 15.22,
     "center": 377.0,
     "figure_height": 1305,
-    "display_scale": 1.1822772500490248,
+    "display_scale": 1.232183908045977,
     "pixel_size": [
       2048,
       1728
@@ -2177,14 +2177,14 @@
       1468,
       1600
     ],
-    "scale_correction": 0.930745
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-109.png",
     "time": 15.36,
     "center": 353.0,
-    "figure_height": 1152,
-    "display_scale": 1.3888087444526165,
+    "figure_height": 1151,
+    "display_scale": 1.3970460469157255,
     "pixel_size": [
       2048,
       1728
@@ -2197,14 +2197,14 @@
       1507,
       1600
     ],
-    "scale_correction": 0.974172
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-110.png",
     "time": 15.5,
     "center": 398.0,
     "figure_height": 1128,
-    "display_scale": 1.4235557224094515,
+    "display_scale": 1.425531914893617,
     "pixel_size": [
       2048,
       1728
@@ -2217,14 +2217,14 @@
       1454,
       1600
     ],
-    "scale_correction": 0.996366
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-111.png",
     "time": 15.64,
     "center": 394.0,
-    "figure_height": 1124,
-    "display_scale": 1.426978212401674,
+    "figure_height": 1122,
+    "display_scale": 1.4331550802139037,
     "pixel_size": [
       2048,
       1728
@@ -2237,14 +2237,14 @@
       1510,
       1600
     ],
-    "scale_correction": 0.999981
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-112.png",
     "time": 15.78,
     "center": 401.0,
-    "figure_height": 1129,
-    "display_scale": 1.3961317661183272,
+    "figure_height": 1127,
+    "display_scale": 1.4267968056787932,
     "pixel_size": [
       2048,
       1728
@@ -2257,14 +2257,14 @@
       1519,
       1600
     ],
-    "scale_correction": 0.978038
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-113.png",
     "time": 15.92,
     "center": 402.0,
-    "figure_height": 1132,
-    "display_scale": 1.4012600708981895,
+    "figure_height": 1131,
+    "display_scale": 1.4217506631299734,
     "pixel_size": [
       2048,
       1728
@@ -2277,14 +2277,14 @@
       1482,
       1600
     ],
-    "scale_correction": 0.984239
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-114.png",
     "time": 16.06,
     "center": 386.0,
-    "figure_height": 1120,
-    "display_scale": 1.4118727492883623,
+    "figure_height": 1119,
+    "display_scale": 1.4369973190348526,
     "pixel_size": [
       2048,
       1728
@@ -2297,14 +2297,14 @@
       1470,
       1600
     ],
-    "scale_correction": 0.985875
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-115.png",
     "time": 16.2,
     "center": 384.0,
     "figure_height": 1137,
-    "display_scale": 1.4099714960417589,
+    "display_scale": 1.4142480211081794,
     "pixel_size": [
       2048,
       1728
@@ -2317,14 +2317,14 @@
       1412,
       1600
     ],
-    "scale_correction": 0.990017
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-116.png",
     "time": 16.34,
     "center": 367.0,
-    "figure_height": 1152,
-    "display_scale": 1.4181017467818466,
+    "figure_height": 1149,
+    "display_scale": 1.3994778067885119,
     "pixel_size": [
       2048,
       1728
@@ -2337,14 +2337,14 @@
       1397,
       1600
     ],
-    "scale_correction": 0.994719
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-117.png",
     "time": 16.48,
     "center": 349.0,
-    "figure_height": 1156,
-    "display_scale": 1.401720563707211,
+    "figure_height": 1155,
+    "display_scale": 1.3922077922077922,
     "pixel_size": [
       2048,
       1728
@@ -2357,14 +2357,14 @@
       1415,
       1600
     ],
-    "scale_correction": 0.986643
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-118.png",
     "time": 16.62,
     "center": 342.0,
-    "figure_height": 1161,
-    "display_scale": 1.44177411201574,
+    "figure_height": 1162,
+    "display_scale": 1.3838209982788297,
     "pixel_size": [
       2048,
       1728
@@ -2377,14 +2377,14 @@
       1442,
       1600
     ],
-    "scale_correction": 1.019225
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-119.png",
     "time": 16.78,
     "center": 328.0,
-    "figure_height": 1186,
-    "display_scale": 1.4010239923109569,
+    "figure_height": 1183,
+    "display_scale": 1.3592561284868978,
     "pixel_size": [
       2048,
       1728
@@ -2397,14 +2397,14 @@
       1460,
       1600
     ],
-    "scale_correction": 0.984152
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-120.png",
     "time": 16.9,
     "center": 342.0,
-    "figure_height": 1205,
-    "display_scale": 1.2835827822583987,
+    "figure_height": 1202,
+    "display_scale": 1.3377703826955074,
     "pixel_size": [
       2048,
       1728
@@ -2417,14 +2417,14 @@
       1374,
       1600
     ],
-    "scale_correction": 0.901833
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-121.png",
     "time": 17.05,
     "center": 293.0,
     "figure_height": 1180,
-    "display_scale": 1.2941528584540434,
+    "display_scale": 1.3627118644067797,
     "pixel_size": [
       2048,
       1728
@@ -2437,14 +2437,14 @@
       1279,
       1600
     ],
-    "scale_correction": 0.906584
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-122.png",
     "time": 17.18,
     "center": 516.0,
     "figure_height": 1192,
-    "display_scale": 1.2560076853354245,
+    "display_scale": 1.348993288590604,
     "pixel_size": [
       2048,
       1728
@@ -2457,14 +2457,14 @@
       1374,
       1600
     ],
-    "scale_correction": 0.922351
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-123.png",
     "time": 17.3,
     "center": 491.0,
-    "figure_height": 1057,
-    "display_scale": 1.4285967852404249,
+    "figure_height": 1060,
+    "display_scale": 1.5169811320754718,
     "pixel_size": [
       2048,
       1728
@@ -2477,14 +2477,14 @@
       1409,
       1600
     ],
-    "scale_correction": 0.94363
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-124.png",
     "time": 17.42,
     "center": 437.0,
-    "figure_height": 1104,
-    "display_scale": 1.3021593542111796,
+    "figure_height": 1102,
+    "display_scale": 1.4591651542649728,
     "pixel_size": [
       2048,
       1728
@@ -2497,14 +2497,14 @@
       1443,
       1600
     ],
-    "scale_correction": 0.911443
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-125.png",
     "time": 17.55,
     "center": 450.0,
-    "figure_height": 1092,
-    "display_scale": 1.3504163945413692,
+    "figure_height": 1097,
+    "display_scale": 1.4658158614402916,
     "pixel_size": [
       2048,
       1728
@@ -2517,14 +2517,14 @@
       1486,
       1600
     ],
-    "scale_correction": 0.944112
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-126.png",
     "time": 17.68,
     "center": 447.0,
-    "figure_height": 1128,
-    "display_scale": 1.3576787357431992,
+    "figure_height": 1129,
+    "display_scale": 1.4242692648361381,
     "pixel_size": [
       2048,
       1728
@@ -2537,14 +2537,14 @@
       1517,
       1600
     ],
-    "scale_correction": 0.947953
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-127.png",
     "time": 17.82,
     "center": 464.0,
-    "figure_height": 1140,
-    "display_scale": 1.3986329002073778,
+    "figure_height": 1171,
+    "display_scale": 1.3731853116994022,
     "pixel_size": [
       2048,
       1728
@@ -2557,14 +2557,14 @@
       1488,
       1600
     ],
-    "scale_correction": 0.973102
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-128.png",
     "time": 17.95,
     "center": 293.0,
     "figure_height": 1120,
-    "display_scale": 1.433825703003297,
+    "display_scale": 1.4357142857142857,
     "pixel_size": [
       2048,
       1728
@@ -2577,14 +2577,14 @@
       1359,
       1600
     ],
-    "scale_correction": 0.99402
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-129.png",
     "time": 18.07,
     "center": 299.0,
-    "figure_height": 1152,
-    "display_scale": 1.4663458333298345,
+    "figure_height": 1151,
+    "display_scale": 1.3970460469157255,
     "pixel_size": [
       2048,
       1728
@@ -2597,14 +2597,14 @@
       1249,
       1600
     ],
-    "scale_correction": 1.016699
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-130.png",
     "time": 18.17,
     "center": 270.0,
     "figure_height": 1172,
-    "display_scale": 1.4119845062429193,
+    "display_scale": 1.372013651877133,
     "pixel_size": [
       2048,
       1728
@@ -2617,14 +2617,14 @@
       1258,
       1600
     ],
-    "scale_correction": 0.991435
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-131.png",
     "time": 18.25,
     "center": 317.0,
     "figure_height": 1258,
-    "display_scale": 1.2819787780908527,
+    "display_scale": 1.2782193958664547,
     "pixel_size": [
       2048,
       1728
@@ -2637,14 +2637,14 @@
       1264,
       1600
     ],
-    "scale_correction": 0.970655
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-132.png",
     "time": 18.33,
     "center": 240.0,
     "figure_height": 1318,
-    "display_scale": 1.2420140740618468,
+    "display_scale": 1.220030349013657,
     "pixel_size": [
       2048,
       1728
@@ -2657,14 +2657,14 @@
       1284,
       1600
     ],
-    "scale_correction": 0.97625
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-133.png",
     "time": 18.42,
     "center": 303.0,
     "figure_height": 1172,
-    "display_scale": 1.3290765611203095,
+    "display_scale": 1.372013651877133,
     "pixel_size": [
       2048,
       1728
@@ -2677,14 +2677,14 @@
       1205,
       1600
     ],
-    "scale_correction": 0.933221
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-134.png",
     "time": 18.5,
     "center": 320.0,
-    "figure_height": 1172,
-    "display_scale": 1.3796022074580179,
+    "figure_height": 1170,
+    "display_scale": 1.3743589743589744,
     "pixel_size": [
       2048,
       1728
@@ -2697,14 +2697,14 @@
       1276,
       1600
     ],
-    "scale_correction": 0.973162
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-135.png",
     "time": 18.58,
     "center": 328.0,
     "figure_height": 1168,
-    "display_scale": 1.336805957422021,
+    "display_scale": 1.3767123287671232,
     "pixel_size": [
       2048,
       1728
@@ -2717,14 +2717,14 @@
       1312,
       1600
     ],
-    "scale_correction": 0.939755
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-136.png",
     "time": 18.67,
     "center": 331.0,
     "figure_height": 1160,
-    "display_scale": 1.3336354487674411,
+    "display_scale": 1.3862068965517242,
     "pixel_size": [
       2048,
       1728
@@ -2737,14 +2737,14 @@
       1269,
       1600
     ],
-    "scale_correction": 0.939767
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-137.png",
     "time": 18.75,
     "center": 287.0,
     "figure_height": 1168,
-    "display_scale": 1.31631086448155,
+    "display_scale": 1.3767123287671232,
     "pixel_size": [
       2048,
       1728
@@ -2757,14 +2757,14 @@
       1281,
       1600
     ],
-    "scale_correction": 0.929632
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-138.png",
     "time": 18.86,
     "center": 286.0,
-    "figure_height": 1164,
-    "display_scale": 1.3115076544530082,
+    "figure_height": 1161,
+    "display_scale": 1.3850129198966408,
     "pixel_size": [
       2048,
       1728
@@ -2777,14 +2777,14 @@
       1310,
       1600
     ],
-    "scale_correction": 0.923067
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-139.png",
     "time": 18.98,
     "center": 315.0,
-    "figure_height": 1156,
-    "display_scale": 1.3435965532002774,
+    "figure_height": 1155,
+    "display_scale": 1.3922077922077922,
     "pixel_size": [
       2048,
       1728
@@ -2797,14 +2797,14 @@
       1313,
       1600
     ],
-    "scale_correction": 0.94793
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-140.png",
     "time": 19.08,
     "center": 297.0,
-    "figure_height": 1140,
-    "display_scale": 1.3905448022300797,
+    "figure_height": 1138,
+    "display_scale": 1.4130052724077329,
     "pixel_size": [
       2048,
       1728
@@ -2817,14 +2817,14 @@
       1287,
       1600
     ],
-    "scale_correction": 0.976601
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-141.png",
     "time": 19.18,
     "center": 334.0,
-    "figure_height": 1157,
-    "display_scale": 1.440277351392395,
+    "figure_height": 1153,
+    "display_scale": 1.3946227233304422,
     "pixel_size": [
       2048,
       1728
@@ -2837,14 +2837,14 @@
       1422,
       1600
     ],
-    "scale_correction": 1.012289
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-142.png",
     "time": 19.35,
     "center": 305.0,
-    "figure_height": 1158,
-    "display_scale": 1.4373384113344585,
+    "figure_height": 1152,
+    "display_scale": 1.3958333333333333,
     "pixel_size": [
       2048,
       1728
@@ -2857,14 +2857,14 @@
       1363,
       1600
     ],
-    "scale_correction": 1.02048
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-143.png",
     "time": 19.46,
     "center": 281.0,
-    "figure_height": 1158,
-    "display_scale": 1.4291498356954495,
+    "figure_height": 1156,
+    "display_scale": 1.3910034602076125,
     "pixel_size": [
       2048,
       1728
@@ -2877,14 +2877,14 @@
       1363,
       1600
     ],
-    "scale_correction": 1.008801
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-144.png",
     "time": 19.57,
     "center": 258.0,
-    "figure_height": 1160,
-    "display_scale": 1.6499999999999997,
+    "figure_height": 1158,
+    "display_scale": 1.38860103626943,
     "pixel_size": [
       2048,
       1728
@@ -2897,14 +2897,14 @@
       1382,
       1600
     ],
-    "scale_correction": 1.16
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-145.png",
     "time": 19.68,
     "center": 269.0,
-    "figure_height": 1157,
-    "display_scale": 1.5697714108414775,
+    "figure_height": 1158,
+    "display_scale": 1.38860103626943,
     "pixel_size": [
       2048,
       1728
@@ -2917,14 +2917,14 @@
       1379,
       1600
     ],
-    "scale_correction": 1.103915
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-146.png",
     "time": 19.79,
     "center": 311.0,
-    "figure_height": 1161,
-    "display_scale": 1.5305038403757774,
+    "figure_height": 1158,
+    "display_scale": 1.38860103626943,
     "pixel_size": [
       2048,
       1728
@@ -2937,14 +2937,14 @@
       1373,
       1600
     ],
-    "scale_correction": 1.076918
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-147.png",
     "time": 19.9,
     "center": 289.0,
-    "figure_height": 1156,
-    "display_scale": 1.4783924476474284,
+    "figure_height": 1158,
+    "display_scale": 1.38860103626943,
     "pixel_size": [
       2048,
       1728
@@ -2957,14 +2957,14 @@
       1367,
       1600
     ],
-    "scale_correction": 1.038756
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-148.png",
     "time": 20.01,
     "center": 257.0,
-    "figure_height": 1160,
-    "display_scale": 1.4078430116950473,
+    "figure_height": 1161,
+    "display_scale": 1.3850129198966408,
     "pixel_size": [
       2048,
       1728
@@ -2977,14 +2977,14 @@
       1379,
       1600
     ],
-    "scale_correction": 0.989756
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-149.png",
     "time": 20.12,
     "center": 265.0,
-    "figure_height": 1161,
-    "display_scale": 1.4151543912089035,
+    "figure_height": 1158,
+    "display_scale": 1.38860103626943,
     "pixel_size": [
       2048,
       1728
@@ -2997,14 +2997,14 @@
       1383,
       1600
     ],
-    "scale_correction": 0.995754
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-150.png",
     "time": 20.23,
     "center": 291.0,
-    "figure_height": 1164,
-    "display_scale": 1.391054122488662,
+    "figure_height": 1165,
+    "display_scale": 1.3802575107296138,
     "pixel_size": [
       2048,
       1728
@@ -3017,14 +3017,14 @@
       1381,
       1600
     ],
-    "scale_correction": 0.981325
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-151.png",
     "time": 20.34,
     "center": 284.0,
-    "figure_height": 1165,
-    "display_scale": 1.3709671391759937,
+    "figure_height": 1166,
+    "display_scale": 1.379073756432247,
     "pixel_size": [
       2048,
       1728
@@ -3037,14 +3037,14 @@
       1388,
       1600
     ],
-    "scale_correction": 0.967986
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-152.png",
     "time": 20.45,
     "center": 295.0,
-    "figure_height": 1164,
-    "display_scale": 1.373291428017955,
+    "figure_height": 1167,
+    "display_scale": 1.3778920308483291,
     "pixel_size": [
       2048,
       1728
@@ -3057,14 +3057,14 @@
       1385,
       1600
     ],
-    "scale_correction": 0.968795
+    "fixed_screen_height": 1608
   },
   {
     "file": "cel-153.png",
     "time": 20.56,
     "center": 286.0,
-    "figure_height": 1164,
-    "display_scale": 1.3714537171069838,
+    "figure_height": 1165,
+    "display_scale": 1.3802575107296138,
     "pixel_size": [
       2048,
       1728
@@ -3077,6 +3077,6 @@
       1386,
       1600
     ],
-    "scale_correction": 0.967498
+    "fixed_screen_height": 1608
   }
 ]

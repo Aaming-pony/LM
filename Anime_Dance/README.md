@@ -7,6 +7,7 @@
 - 20.60 秒、3840×2160、60 FPS，154 张独立动作稿。
 - 舞蹈姿势按原视频时码排帧。每个画面只合成一张角色画稿。
 - 每张稿使用 2048×1728 的画布，地面线在 y=1600。抬起的脚保留离地高度。
+- 全片沿用同一支撑脚基线，头顶到基线的合成高度统一为 1608 像素。举手的画格按发顶测量，并为最高的手势保留画面空间。
 - [十段分镜](assets/storyboard/dance-timeline.json)和[画稿时码、尺寸与来源](assets/storyboard/cel-timing.json)随工程提供。
 
 ## 本地复现
@@ -19,6 +20,13 @@ python render_direct_hires.py local-assets/delivery local-assets/delivery/dance-
 ```
 
 `local-assets/delivery` 需要有 `frames.json`、`dance-poses.json` 和 `cels/` 下的独立 PNG 画稿。仓库附带与最终版对应的画稿时码清单。原片、原声、参考图、人物模型、逐帧图、画稿和含原声成片来自本地项目素材，均保存在本地。
+
+更新画稿后，可先重新计算合成比例。以下示例会用新清单替换本地交付清单，再运行上面的渲染命令。
+
+```powershell
+python lock_framing.py local-assets/delivery local-assets/delivery local-assets/framing.json
+Copy-Item local-assets/framing.json local-assets/delivery/frames.json
+```
 
 ## 其他制作入口
 
